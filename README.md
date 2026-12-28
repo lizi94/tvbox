@@ -26,7 +26,7 @@
 
 | # | 名称 | 地址 |
 |---|---|---|
-| 1 | 嗷呜单仓 | `https://9763.kstore.vip/aowu.json` |
+| 1 | 嗷呜单仓 | `https://jijietvbox.lol/tv/aowu.json` |
 | 2 | 王二小单仓 | `https://9280.kstore.vip/newwex.json` |
 | 3 | 南风单仓 | `https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json` |
 | 4 | 摸鱼单仓 | `http://www.y456y.com` |
