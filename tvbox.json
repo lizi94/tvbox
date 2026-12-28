@@ -2,16 +2,16 @@
   "description": "收集于网络，免费分享，仅供测试交流，禁止内置售卖！接口由第三方维护，随时可能失效，请自行甄别。",
   "urls": [
     {
+      "name": "南风单仓",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json"
+    },
+    {
       "name": "嗷呜单仓",
-      "url": "https://jijietvbox.lol/tv/aowu.json"
+      "url": "https://9763.kstore.vip/aowu.json"
     },
     {
       "name": "王二小单仓",
       "url": "https://9280.kstore.vip/newwex.json"
-    },
-    {
-      "name": "南风单仓",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json"
     },
     {
       "name": "摸鱼单仓",

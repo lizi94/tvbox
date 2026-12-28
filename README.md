@@ -15,7 +15,7 @@
 ## 一、怎么用
 
 1. 打开 设置 → 点播 → 配置地址，粘贴上面的**订阅地址**，确定。
-2. 本文件是多仓格式：客户端会**自动载入第一条（嗷呜单仓）**，其余 3 条同时注册进配置列表，
+2. 本文件是多仓格式：客户端会**自动载入第一条（南风单仓）**，其余 3 条同时注册进配置列表，
    之后可在 设置 → 点播 → 配置 里随时切换，不用重新粘贴地址。
 3. 首次载入会下载 `spider.jar`（约 1–3 MB），慢一两秒属正常。
 
@@ -26,9 +26,9 @@
 
 | # | 名称 | 地址 |
 |---|---|---|
-| 1 | 嗷呜单仓 | `https://jijietvbox.lol/tv/aowu.json` |
-| 2 | 王二小单仓 | `https://9280.kstore.vip/newwex.json` |
-| 3 | 南风单仓 | `https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json` |
+| 1 | 南风单仓 | `https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json` |
+| 2 | 嗷呜单仓 | `https://9763.kstore.vip/aowu.json` |
+| 3 | 王二小单仓 | `https://9280.kstore.vip/newwex.json` |
 | 4 | 摸鱼单仓 | `http://www.y456y.com` |
 
 ## 三、免责声明
