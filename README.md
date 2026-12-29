@@ -9,8 +9,8 @@
 | 线路数 | 4 条 |
 | 客户端 | FongMi/TV 及衍生（多仓 `urls` 协议） |
 
-> **GitHub 加速**：托管在 GitHub 上的链接（`raw.githubusercontent.com` / `gist.githubusercontent.com`）
-> 已统一加 `https://gh-proxy.com/` 前缀，国内直连更稳，客户端照常解析。
+> **国内加速**：订阅地址可用上表的 gh-proxy 加速链接；南风单仓已切换为腾讯 CNB 镜像（`cnb.cool`），
+> 国内直连更快，客户端照常解析。
 
 ## 一、怎么用
 
@@ -27,7 +27,7 @@
 | # | 名称 | 地址 |
 |---|---|---|
 | 1 | 嗷呜单仓 | `https://9763.kstore.vip/aowu.json` |
-| 2 | 南风单仓 | `https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json` |
+| 2 | 南风单仓 | `https://cnb.cool/wadxm2026/TVBox/-/git/raw/main/XC.json` |
 | 3 | 王二小单仓 | `https://9280.kstore.vip/newwex.json` |
 | 4 | 摸鱼单仓 | `http://www.y456y.com` |
 
