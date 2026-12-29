@@ -2,20 +2,116 @@
   "description": "收集于网络，免费分享，仅供测试交流，禁止内置售卖！接口由第三方维护，随时可能失效，请自行甄别。",
   "urls": [
     {
+      "name": "XW单仓",
+      "url": "https://7337.kstore.vip/xw/测试勿传"
+    },
+    {
+      "name": "王二小AI单仓",
+      "url": "https://9280.kstore.vip/aiwex.json"
+    },
+    {
+      "name": "摸鱼单仓",
+      "url": "http://www.y456y.com"
+    },
+    {
+      "name": "摸鱼6800单仓",
+      "url": "https://6800.kstore.vip/fish.json"
+    },
+    {
+      "name": "摸鱼备单仓",
+      "url": "http://fish.y456y.com"
+    },
+    {
+      "name": "蛋蛋单仓",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json"
+    },
+    {
+      "name": "王二小TV域单仓",
+      "url": "http://tvbox.王二小放牛娃.top"
+    },
+    {
       "name": "嗷呜单仓",
       "url": "https://9763.kstore.vip/aowu.json"
     },
     {
-      "name": "南风单仓",
-      "url": "https://cnb.cool/wadxm2026/TVBox/-/git/raw/main/XC.json"
+      "name": "王二小AI域单仓",
+      "url": "http://ai.xn--4kq62z5rby2qupq9ub.top"
+    },
+    {
+      "name": "王二小新987单仓",
+      "url": "http://new.999888987.xyz"
+    },
+    {
+      "name": "王二小TV987单仓",
+      "url": "http://tv.999888987.xyz"
+    },
+    {
+      "name": "易TV单仓",
+      "url": "https://15318.kstore.space/easytv.jpg"
+    },
+    {
+      "name": "王二小新域单仓",
+      "url": "http://new.王二小放牛娃.top"
+    },
+    {
+      "name": "王二小新123单仓",
+      "url": "http://new.999888123.xyz"
+    },
+    {
+      "name": "极客小盒单仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ph7368/ok/main/极客小盒.json"
+    },
+    {
+      "name": "王二小TV123单仓",
+      "url": "http://tv.999888123.xyz"
+    },
+    {
+      "name": "易单仓",
+      "url": "https://15889.kstore.space/yi.json"
+    },
+    {
+      "name": "南风镜像单仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+    },
+    {
+      "name": "CatVod单仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+    },
+    {
+      "name": "肥猫单仓",
+      "url": "http://肥猫.net/"
+    },
+    {
+      "name": "CatVod备单仓",
+      "url": "https://gh.dpik.top/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+    },
+    {
+      "name": "小虎斑单仓",
+      "url": "http://hb.小虎斑.site:25252/仅供测试"
+    },
+    {
+      "name": "宝盒单仓",
+      "url": "http://宝盒接口.top"
+    },
+    {
+      "name": "菜妮丝单仓",
+      "url": "https://tv.xn--yhqu5zs87a.top"
+    },
+    {
+      "name": "欧歌单仓",
+      "url": "http://play.iptv365.org/欧歌/api.json"
+    },
+    {
+      "name": "王二小Wex单仓",
+      "url": "https://9280.kstore.vip/wex.json"
     },
     {
       "name": "王二小单仓",
       "url": "https://9280.kstore.vip/newwex.json"
     },
     {
-      "name": "摸鱼单仓",
-      "url": "http://www.y456y.com"
+      "name": "王二小AI备单仓",
+      "url": "https://9280.kstore.space/aiwex.json"
     }
   ]
 }
